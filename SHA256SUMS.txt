@@ -1,0 +1,4 @@
+0b0745be20fc2e6a8657de6bd65e966c5efc8e21f845d51c2bb13cef3b7cf1fa  NextMux-2.0.3-arm64.dmg
+fecbd862200ef3cb3dd2076555407ab8cbf4f9a58cd7e6e290f1859dfabb9749  NextMux-2.0.3-x64.dmg
+1b5269d1a0c4541c048426bd575226bf4e7afa5deccef6ec339e32c9639a1c16  NextMux-2.0.3-x64-setup.exe
+8ebec3014a4f4713b5dc0dc71b149e04afc98f5fad4e1a176fff12e0f1efe55c  NextMux-2.0.3-arm64-setup.exe
