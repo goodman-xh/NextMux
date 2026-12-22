@@ -112,10 +112,10 @@ https://github.com/user-attachments/assets/a71b55cf-17e3-4dc3-8cbf-5459afc54d77
 
 | 操作系统 | CPU 架构 | GitHub Release 安装包下载 | 官网高速直链 (`nextmux.app`) |
 | :--- | :--- | :--- | :--- |
-| **macOS** (`12.0+`) | Apple 芯片 (`darwin-arm64`) | [`NextMux-2.0.4-arm64.dmg`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-arm64.dmg) | [官网直链下载](https://dl.nextmux.app/updates/releases/v2.0.4/macos/arm64/NextMux-2.0.4-arm64.dmg) |
-| **macOS** (`12.0+`) | Intel 芯片 (`darwin-x64`) | [`NextMux-2.0.4-x64.dmg`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-x64.dmg) | [官网直链下载](https://dl.nextmux.app/updates/releases/v2.0.4/macos/x64/NextMux-2.0.4-x64.dmg) |
-| **Windows** (`10 / 11`) | x64 (`win32-x64`) | [`NextMux-2.0.4-x64-setup.exe`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-x64-setup.exe) | [官网直链下载](https://dl.nextmux.app/updates/releases/v2.0.4/windows/x64/NextMux-2.0.4-x64-setup.exe) |
-| **Windows** (`11`) | ARM64 (`win32-arm64`) | [`NextMux-2.0.4-arm64-setup.exe`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-arm64-setup.exe) | [官网直链下载](https://dl.nextmux.app/updates/releases/v2.0.4/windows/arm64/NextMux-2.0.4-arm64-setup.exe) |
+| **macOS** (`12.0+`) | Apple 芯片 (`darwin-arm64`) | [`NextMux-2.0.4-arm64.dmg`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-arm64.dmg) | [官网直链下载](https://nextmux.app/updates/releases/v2.0.4/macos/arm64/NextMux-2.0.4-arm64.dmg) |
+| **macOS** (`12.0+`) | Intel 芯片 (`darwin-x64`) | [`NextMux-2.0.4-x64.dmg`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-x64.dmg) | [官网直链下载](https://nextmux.app/updates/releases/v2.0.4/macos/x64/NextMux-2.0.4-x64.dmg) |
+| **Windows** (`10 / 11`) | x64 (`win32-x64`) | [`NextMux-2.0.4-x64-setup.exe`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-x64-setup.exe) | [官网直链下载](https://nextmux.app/updates/releases/v2.0.4/windows/x64/NextMux-2.0.4-x64-setup.exe) |
+| **Windows** (`11`) | ARM64 (`win32-arm64`) | [`NextMux-2.0.4-arm64-setup.exe`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-arm64-setup.exe) | [官网直链下载](https://nextmux.app/updates/releases/v2.0.4/windows/arm64/NextMux-2.0.4-arm64-setup.exe) |
 
 > 已安装的桌面端会在后台自动检测 `https://nextmux.app/updates`，当发现新版本时会在左下角账户栏旁显示圆角蓝色 **“更新”** 按钮，支持后台静默下载与一键升级。
 

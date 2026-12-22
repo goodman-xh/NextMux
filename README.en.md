@@ -109,10 +109,10 @@ Every release is built and verified independently for all 4 OS/CPU targets (no f
 
 | Operating System | CPU Architecture | GitHub Release Installer | Official Website Mirror (`nextmux.app`) |
 | :--- | :--- | :--- | :--- |
-| **macOS** (`12.0+`) | Apple Silicon (`darwin-arm64`) | [`NextMux-2.0.4-arm64.dmg`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-arm64.dmg) | [Download via nextmux.app](https://dl.nextmux.app/updates/releases/v2.0.4/macos/arm64/NextMux-2.0.4-arm64.dmg) |
-| **macOS** (`12.0+`) | Intel (`darwin-x64`) | [`NextMux-2.0.4-x64.dmg`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-x64.dmg) | [Download via nextmux.app](https://dl.nextmux.app/updates/releases/v2.0.4/macos/x64/NextMux-2.0.4-x64.dmg) |
-| **Windows** (`10 / 11`) | x64 (`win32-x64`) | [`NextMux-2.0.4-x64-setup.exe`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-x64-setup.exe) | [Download via nextmux.app](https://dl.nextmux.app/updates/releases/v2.0.4/windows/x64/NextMux-2.0.4-x64-setup.exe) |
-| **Windows** (`11`) | ARM64 (`win32-arm64`) | [`NextMux-2.0.4-arm64-setup.exe`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-arm64-setup.exe) | [Download via nextmux.app](https://dl.nextmux.app/updates/releases/v2.0.4/windows/arm64/NextMux-2.0.4-arm64-setup.exe) |
+| **macOS** (`12.0+`) | Apple Silicon (`darwin-arm64`) | [`NextMux-2.0.4-arm64.dmg`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-arm64.dmg) | [Download via nextmux.app](https://nextmux.app/updates/releases/v2.0.4/macos/arm64/NextMux-2.0.4-arm64.dmg) |
+| **macOS** (`12.0+`) | Intel (`darwin-x64`) | [`NextMux-2.0.4-x64.dmg`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-x64.dmg) | [Download via nextmux.app](https://nextmux.app/updates/releases/v2.0.4/macos/x64/NextMux-2.0.4-x64.dmg) |
+| **Windows** (`10 / 11`) | x64 (`win32-x64`) | [`NextMux-2.0.4-x64-setup.exe`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-x64-setup.exe) | [Download via nextmux.app](https://nextmux.app/updates/releases/v2.0.4/windows/x64/NextMux-2.0.4-x64-setup.exe) |
+| **Windows** (`11`) | ARM64 (`win32-arm64`) | [`NextMux-2.0.4-arm64-setup.exe`](https://github.com/goodman-xh/NextMux/releases/download/v2.0.4/NextMux-2.0.4-arm64-setup.exe) | [Download via nextmux.app](https://nextmux.app/updates/releases/v2.0.4/windows/arm64/NextMux-2.0.4-arm64-setup.exe) |
 
 >Installed clients check `https://nextmux.app/updates` in the background and display a one-click **Update (`更新`)** button in the bottom-left account dock when a newer build is ready.
 
